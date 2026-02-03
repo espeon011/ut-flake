@@ -1,2 +1,3 @@
-# ut-flake
-Nix flake for ut a rust based utilty toolbox for developers
+# Nix flake package for ut
+
+This is a flake for the [ut](https://github.com/ksdme/ut). 
