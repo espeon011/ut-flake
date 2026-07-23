@@ -26,13 +26,13 @@
 
         ut = rustPlatform.buildRustPackage (finalAttrs: {
           pname = "ut";
-          version = "v0.6.0";
+          version = "v0.7.0";
 
           src = pkgs.fetchFromGitHub {
             owner = "ksdme";
             repo = "ut";
             tag = finalAttrs.version;
-            hash = "sha256-SURksZzJS3ouJIyfV7K4PkToPBs7hmOD2xT7IeebWco=";
+            hash = "sha256-jWI1IUHxKfx9FeTyxdorKk0nTrhqASHODlp3CbET0zk=";
           };
 
           cargoHash = "sha256-NsMtTEI5T7eRIFvmOpOpgIWAvmIVD/ojowarLyKiSCM=";
